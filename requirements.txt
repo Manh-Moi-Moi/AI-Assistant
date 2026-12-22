@@ -1,0 +1,5 @@
+pandas
+matplotlib
+scikit-learn
+ollama>=0.5
+ipykernel
